@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="650" viewBox="0 0 1500 650" role="img"><title>RxJS — Stop Execution (Unicast)</title><desc>Explicit cancellation closes the owned upstream execution</desc><defs><marker id="p" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#8108B7"/></marker><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#E50087"/></marker></defs><rect width="1500" height="650" fill="white"/><rect x="14" y="14" width="1472" height="622" rx="18" fill="none" stroke="#8108B7" stroke-width="1.5"/><g font-family="Arial, Helvetica, sans-serif" fill="#37104E">
+<text x="750" y="60" text-anchor="middle" font-size="34" fill="#37104E" font-weight="600">RxJS — Stop Execution (Unicast)</text>
+<text x="750" y="94" text-anchor="middle" font-size="21" fill="#695275" font-weight="400">Explicit cancellation closes the owned upstream execution</text>
+<rect x="251" y="150" width="880" height="255" rx="12" fill="#F8F1FC" stroke="#8108B7" stroke-width="1.6"/>
+<text x="691" y="178" text-anchor="middle" font-size="23" fill="#8108B7" font-weight="500">Pipeline · pipe(...)</text>
+<text x="120" y="238" text-anchor="middle" font-size="22" fill="#37104E" font-weight="400">Source</text>
+<rect x="45" y="254" width="150" height="76" rx="9" fill="#FDECF5" stroke="#E50087" stroke-width="1.8"/>
+<text x="120" y="300" text-anchor="middle" font-size="26" fill="#37104E" font-weight="400">0</text>
+<rect x="315" y="254" width="155" height="76" rx="9" fill="#F1E3FA" stroke="#8108B7" stroke-width="1.8"/>
+<text x="392.5" y="300" text-anchor="middle" font-size="26" fill="#37104E" font-weight="400">filter</text>
+<rect x="610" y="254" width="155" height="76" rx="9" fill="#F1E3FA" stroke="#8108B7" stroke-width="1.8"/>
+<text x="687.5" y="300" text-anchor="middle" font-size="26" fill="#37104E" font-weight="400">map</text>
+<rect x="905" y="254" width="155" height="76" rx="9" fill="#F1E3FA" stroke="#8108B7" stroke-width="1.8"/>
+<text x="982.5" y="300" text-anchor="middle" font-size="26" fill="#37104E" font-weight="400">scan</text>
+<rect x="1295" y="254" width="150" height="76" rx="9" fill="#FDECF5" stroke="#E50087" stroke-width="1.8"/>
+<text x="1370" y="300" text-anchor="middle" font-size="26" fill="#37104E" font-weight="400">…</text>
+<text x="1370" y="238" text-anchor="middle" font-size="22" fill="#37104E" font-weight="400">Sink</text>
+<path d="M315 292 H197" fill="none" stroke="#8108B7" stroke-width="2" marker-end="url(#p)" stroke-linejoin="round"/>
+<text x="255" y="281" text-anchor="middle" font-size="20" fill="#8108B7" font-weight="400">us</text>
+<path d="M610 292 H472" fill="none" stroke="#8108B7" stroke-width="2" marker-end="url(#p)" stroke-linejoin="round"/>
+<text x="540" y="281" text-anchor="middle" font-size="20" fill="#8108B7" font-weight="400">us</text>
+<path d="M905 292 H767" fill="none" stroke="#8108B7" stroke-width="2" marker-end="url(#p)" stroke-linejoin="round"/>
+<text x="835" y="281" text-anchor="middle" font-size="20" fill="#8108B7" font-weight="400">us</text>
+<path d="M1295 292 H1062" fill="none" stroke="#8108B7" stroke-width="2" marker-end="url(#p)" stroke-linejoin="round"/>
+<text x="1177.5" y="281" text-anchor="middle" font-size="20" fill="#8108B7" font-weight="400">us</text>
+<text x="750" y="378" text-anchor="middle" font-size="21" fill="#8108B7" font-weight="400">Close the owned connections and initiate teardown</text>
+<text x="120" y="533" text-anchor="middle" font-size="23" fill="#37104E" font-weight="500">Enter</text>
+<text x="120" y="556" text-anchor="middle" font-size="16" fill="#695275" font-weight="400">Originate the flow</text>
+<text x="750" y="533" text-anchor="middle" font-size="23" fill="#37104E" font-weight="500">Pipeline</text>
+<text x="750" y="556" text-anchor="middle" font-size="16" fill="#695275" font-weight="400">Modify the flow</text>
+<text x="1370" y="533" text-anchor="middle" font-size="23" fill="#37104E" font-weight="500">Exit</text>
+<text x="1370" y="556" text-anchor="middle" font-size="16" fill="#695275" font-weight="400">Consume the flow</text>
+<path d="M45 571 H1455" stroke="#E2D0E9" stroke-width="1"/>
+<path d="M127 605 H66" fill="none" stroke="#8108B7" stroke-width="2" marker-end="url(#p)" stroke-linejoin="round"/>
+<text x="250" y="612" text-anchor="middle" font-size="20" fill="#8108B7" font-weight="400">us — unsubscribe</text>
+<text x="1135" y="612" text-anchor="middle" font-size="18" fill="#37104E" font-weight="400">Unsubscribe does not emit complete()</text>
+</g></svg>
