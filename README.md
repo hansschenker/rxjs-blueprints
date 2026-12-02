@@ -8,6 +8,8 @@ Created by Hans Schenker with the help of **ChatGPT (OpenAI GPT-6.2)**, AI co-au
 
 ## RxJS Visual Grammar
 
+The grammar now has its own [dedicated repository](https://github.com/hansschenker/rxjs-visual-grammar) and [navigable website](https://netxpert.ch/rxjs-visual-grammar/). This original explanation remains preserved here; the Blueprints collection supplies worked expressions of the grammar.
+
 **RxJS Blueprints is the vocabulary and grammar of a visual language for understanding reactive dataflows.**
 
 The blueprints are not merely illustrations of individual operators. They use reusable visual symbols, composition rules and well-defined meanings to describe the RxJS Machinery. Every arrow, label and enclosing box has a semantic purpose.
