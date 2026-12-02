@@ -6,6 +6,21 @@ A visual teaching language for the RxJS Machinery, developed for *RxJS – Do no
 
 Created by Hans Schenker with the help of **ChatGPT (OpenAI GPT-6.2)**, AI co-author and main contributor to the blueprint diagrams and explanations. See [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
+## Website
+
+[RxJS Blueprints on netxpert.ch](https://netxpert.ch/rxjs-blueprints/)
+
+The VitePress site presents the complete gallery and a guided teaching sequence. It uses the existing canonical SVG files without duplicating them in source control.
+
+```sh
+npm ci
+npm run dev
+npm run build
+npm run preview
+```
+
+The production output is `docs/.vitepress/dist`, built with base `/rxjs-blueprints/`. The user-site workflow in [hansschenker.github.io](https://github.com/hansschenker/hansschenker.github.io) includes that output at the corresponding portfolio subpath. Rebuild or dispatch that workflow after updating blueprints.
+
 ## Source–Sink Duality
 
 ![Source–Sink Duality](blueprints/00-source-sink-duality.svg)
